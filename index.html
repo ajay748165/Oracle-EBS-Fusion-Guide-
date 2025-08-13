@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oracle EBS & Fusion Guide</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1><i class="fas fa-database"></i> Oracle EBS & Fusion Guide</h1>
+            <p>Complete guide to using Oracle E-Business Suite and Fusion Applications</p>
+        </div>
+    </header>
+
+    <nav class="navigation">
+        <div class="container">
+            <ul class="nav-tabs">
+                <li><a href="#overview" class="nav-link active">Overview</a></li>
+                <li><a href="#ebs-usage" class="nav-link">EBS Usage</a></li>
+                <li><a href="#fusion-usage" class="nav-link">Fusion Usage</a></li>
+                <li><a href="#integration" class="nav-link">Integration</a></li>
+                <li><a href="#migration" class="nav-link">Migration</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Overview Section -->
+        <section id="overview" class="content-section active">
+            <h2>System Overview</h2>
+            
+            <div class="comparison-grid">
+                <div class="system-card ebs-card">
+                    <div class="card-header">
+                        <i class="fas fa-server"></i>
+                        <h3>Oracle EBS</h3>
+                    </div>
+                    <div class="card-content">
+                        <h4>Characteristics</h4>
+                        <ul>
+                            <li>On-premises deployment</li>
+                            <li>Highly customizable</li>
+                            <li>Forms-based interface</li>
+                            <li>Mature, stable platform</li>
+                            <li>Complex implementation</li>
+                        </ul>
+                        
+                        <h4>Best For</h4>
+                        <ul>
+                            <li>Large enterprises with complex processes</li>
+                            <li>Organizations with heavy customizations</li>
+                            <li>Industries with specific compliance needs</li>
+                            <li>Companies with existing EBS investments</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="system-card fusion-card">
+                    <div class="card-header">
+                        <i class="fas fa-cloud"></i>
+                        <h3>Oracle Fusion</h3>
+                    </div>
+                    <div class="card-content">
+                        <h4>Characteristics</h4>
+                        <ul>
+                            <li>Cloud-native SaaS</li>
+                            <li>Modern web interface</li>
+                            <li>Regular updates</li>
+                            <li>Built-in analytics</li>
+                            <li>Faster implementation</li>
+                        </ul>
+                        
+                        <h4>Best For</h4>
+                        <ul>
+                            <li>Organizations seeking modern UX</li>
+                            <li>Companies wanting reduced IT overhead</li>
+                            <li>Businesses needing mobile access</li>
+                            <li>New implementations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EBS Usage Section -->
+        <section id="ebs-usage" class="content-section">
+            <h2>Oracle EBS Usage</h2>
+            
+            <div class="usage-grid">
+                <div class="usage-card">
+                    <h3><i class="fas fa-sign-in-alt"></i> Getting Started</h3>
+                    <div class="step-list">
+                        <div class="step">
+                            <span class="step-number">1</span>
+                            <div class="step-content">
+                                <h4>Access the System</h4>
+                                <p>Navigate to your EBS URL (typically http://server:port/OA_HTML/AppsLogin)</p>
+                                <div class="code-block">
+                                    <code>Username: [your_username]<br>Password: [your_password]<br>Responsibility: [assigned_responsibility]</code>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <span class="step-number">2</span>
+                            <div class="step-content">
+                                <h4>Navigate the Interface</h4>
+                                <p>Use the Navigator menu to access different modules and functions</p>
+                                <ul>
+                                    <li>Forms-based applications for data entry</li>
+                                    <li>Self-Service pages for modern web interface</li>
+                                    <li>Reports and concurrent programs</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="usage-card">
+                    <h3><i class="fas fa-cogs"></i> Key Modules</h3>
+                    <div class="module-list">
+                        <div class="module-item">
+                            <h4>Financial Management</h4>
+                            <p>General Ledger, AP, AR, Fixed Assets</p>
+                            <span class="module-path">Navigator → Financial → [Module]</span>
+                        </div>
+                        
+                        <div class="module-item">
+                            <h4>Supply Chain</h4>
+                            <p>Inventory, Purchasing, Order Management</p>
+                            <span class="module-path">Navigator → Supply Chain → [Module]</span>
+                        </div>
+                        
+                        <div class="module-item">
+                            <h4>Human Resources</h4>
+                            <p>HRMS, Payroll, Benefits</p>
+                            <span class="module-path">Navigator → Human Resources → [Module]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="usage-card">
+                    <h3><i class="fas fa-tools"></i> Best Practices</h3>
+                    <ul class="best-practices">
+                        <li><strong>Data Entry:</strong> Always validate data before saving</li>
+                        <li><strong>Concurrent Programs:</strong> Schedule long-running reports during off-hours</li>
+                        <li><strong>Customizations:</strong> Document all customizations for future reference</li>
+                        <li><strong>Security:</strong> Follow principle of least privilege for user access</li>
+                        <li><strong>Performance:</strong> Use query-by-example efficiently</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fusion Usage Section -->
+        <section id="fusion-usage" class="content-section">
+            <h2>Oracle Fusion Usage</h2>
+            
+            <div class="usage-grid">
+                <div class="usage-card">
+                    <h3><i class="fas fa-rocket"></i> Getting Started</h3>
+                    <div class="step-list">
+                        <div class="step">
+                            <span class="step-number">1</span>
+                            <div class="step-content">
+                                <h4>Cloud Access</h4>
+                                <p>Access via your organization's Fusion cloud URL</p>
+                                <div class="code-block">
+                                    <code>https://[your-domain].oraclecloud.com</code>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <span class="step-number">2</span>
+                            <div class="step-content">
+                                <h4>Modern Interface</h4>
+                                <p>Navigate using the modern, responsive web interface</p>
+                                <ul>
+                                    <li>Dashboard-driven home pages</li>
+                                    <li>Mobile-responsive design</li>
+                                    <li>Contextual navigation</li>
+                                    <li>Built-in search capabilities</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="usage-card">
+                    <h3><i class="fas fa-th-large"></i> Application Areas</h3>
+                    <div class="fusion-modules">
+                        <div class="fusion-module">
+                            <i class="fas fa-users"></i>
+                            <h4>HCM Cloud</h4>
+                            <p>Human Capital Management</p>
+                            <ul>
+                                <li>Core HR</li>
+                                <li>Talent Management</li>
+                                <li>Workforce Planning</li>
+                                <li>Payroll</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="fusion-module">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>ERP Cloud</h4>
+                            <p>Enterprise Resource Planning</p>
+                            <ul>
+                                <li>Financial Management</li>
+                                <li>Procurement</li>
+                                <li>Project Management</li>
+                                <li>Risk Management</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="fusion-module">
+                            <i class="fas fa-handshake"></i>
+                            <h4>CX Cloud</h4>
+                            <p>Customer Experience</p>
+                            <ul>
+                                <li>Sales</li>
+                                <li>Marketing</li>
+                                <li>Service</li>
+                                <li>Commerce</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="usage-card">
+                    <h3><i class="fas fa-star"></i> Key Features</h3>
+                    <div class="feature-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h4>Mobile Ready</h4>
+                            <p>Access from any device with responsive design</p>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <i class="fas fa-brain"></i>
+                            <h4>AI & Analytics</h4>
+                            <p>Built-in artificial intelligence and advanced analytics</p>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <i class="fas fa-sync"></i>
+                            <h4>Regular Updates</h4>
+                            <p>Quarterly updates with new features and improvements</p>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <i class="fas fa-plug"></i>
+                            <h4>API Integration</h4>
+                            <p>REST APIs for easy integration with other systems</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Integration Section -->
+        <section id="integration" class="content-section">
+            <h2>Integration Strategies</h2>
+            
+            <div class="integration-container">
+                <div class="integration-card">
+                    <h3><i class="fas fa-exchange-alt"></i> Coexistence Patterns</h3>
+                    
+                    <div class="pattern-item">
+                        <h4>1. Side-by-Side</h4>
+                        <p>Run both systems independently with data synchronization</p>
+                        <div class="pros-cons">
+                            <div class="pros">
+                                <h5>Pros:</h5>
+                                <ul>
+                                    <li>Minimal disruption</li>
+                                    <li>Gradual transition</li>
+                                    <li>Risk mitigation</li>
+                                </ul>
+                            </div>
+                            <div class="cons">
+                                <h5>Cons:</h5>
+                                <ul>
+                                    <li>Higher costs</li>
+                                    <li>Data consistency challenges</li>
+                                    <li>Complex maintenance</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pattern-item">
+                        <h4>2. Phased Migration</h4>
+                        <p>Migrate modules one at a time from EBS to Fusion</p>
+                        <div class="migration-phases">
+                            <div class="phase">Phase 1: HCM</div>
+                            <div class="phase">Phase 2: Financials</div>
+                            <div class="phase">Phase 3: Supply Chain</div>
+                            <div class="phase">Phase 4: CRM</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="integration-card">
+                    <h3><i class="fas fa-link"></i> Integration Technologies</h3>
+                    
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <h4>Oracle Integration Cloud (OIC)</h4>
+                            <p>Native cloud integration platform</p>
+                            <ul>
+                                <li>Pre-built adapters</li>
+                                <li>Visual development</li>
+                                <li>Monitoring and management</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-item">
+                            <h4>REST APIs</h4>
+                            <p>Modern API-based integration</p>
+                            <ul>
+                                <li>Real-time data exchange</li>
+                                <li>Lightweight protocols</li>
+                                <li>Easy to implement</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-item">
+                            <h4>File-Based Integration</h4>
+                            <p>Batch data transfer methods</p>
+                            <ul>
+                                <li>CSV/XML files</li>
+                                <li>Scheduled transfers</li>
+                                <li>Error handling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Migration Section -->
+        <section id="migration" class="content-section">
+            <h2>Migration Strategy</h2>
+            
+            <div class="migration-roadmap">
+                <div class="roadmap-header">
+                    <h3><i class="fas fa-route"></i> Migration Roadmap</h3>
+                    <p>Step-by-step approach to migrate from EBS to Fusion</p>
+                </div>
+                
+                <div class="roadmap-steps">
+                    <div class="roadmap-step">
+                        <div class="step-icon">1</div>
+                        <div class="step-content">
+                            <h4>Assessment & Planning</h4>
+                            <ul>
+                                <li>Current state analysis</li>
+                                <li>Customization inventory</li>
+                                <li>Data quality assessment</li>
+                                <li>Business process review</li>
+                            </ul>
+                            <span class="duration">Duration: 2-3 months</span>
+                        </div>
+                    </div>
+                    
+                    <div class="roadmap-step">
+                        <div class="step-icon">2</div>
+                        <div class="step-content">
+                            <h4>Design & Configuration</h4>
+                            <ul>
+                                <li>Future state design</li>
+                                <li>Fusion configuration</li>
+                                <li>Integration architecture</li>
+                                <li>Security model design</li>
+                            </ul>
+                            <span class="duration">Duration: 3-4 months</span>
+                        </div>
+                    </div>
+                    
+                    <div class="roadmap-step">
+                        <div class="step-icon">3</div>
+                        <div class="step-content">
+                            <h4>Data Migration</h4>
+                            <ul>
+                                <li>Data extraction from EBS</li>
+                                <li>Data transformation</li>
+                                <li>Data validation</li>
+                                <li>Load into Fusion</li>
+                            </ul>
+                            <span class="duration">Duration: 2-3 months</span>
+                        </div>
+                    </div>
+                    
+                    <div class="roadmap-step">
+                        <div class="step-icon">4</div>
+                        <div class="step-content">
+                            <h4>Testing & Training</h4>
+                            <ul>
+                                <li>System testing</li>
+                                <li>User acceptance testing</li>
+                                <li>Performance testing</li>
+                                <li>End-user training</li>
+                            </ul>
+                            <span class="duration">Duration: 2-3 months</span>
+                        </div>
+                    </div>
+                    
+                    <div class="roadmap-step">
+                        <div class="step-icon">5</div>
+                        <div class="step-content">
+                            <h4>Go-Live & Support</h4>
+                            <ul>
+                                <li>Production cutover</li>
+                                <li>Post go-live support</li>
+                                <li>Issue resolution</li>
+                                <li>Optimization</li>
+                            </ul>
+                            <span class="duration">Duration: 1-2 months</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="migration-tools">
+                <h3><i class="fas fa-toolbox"></i> Migration Tools</h3>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <h4>Oracle Cloud Readiness Advisor</h4>
+                        <p>Analyzes EBS customizations and provides migration recommendations</p>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <h4>Application Data Migration (ADM)</h4>
+                        <p>Automated data migration tool for moving data from EBS to Fusion</p>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <h4>Oracle Integration Cloud</h4>
+                        <p>Integration platform for connecting EBS and Fusion during transition</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Oracle Systems Guide. Educational purposes only.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
